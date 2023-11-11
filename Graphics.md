@@ -1,5 +1,3 @@
- Graphics
-
 In this part, you can find all the creative prompts that brought the game visuals to life.
 
 ## Title Screen (DALL·E 3 from GPT-4)
@@ -16,7 +14,7 @@ _**N.B:**_ In my initial experimentation with prompts, I noticed that ChatGPT di
 
 > **Syringes Madness!!!**
 
-* **Backgrounds (Midjourney):**
+## Backgrounds (Midjourney)
 
 _**Background prompt:**_ "Angry birds skyline in iPhone screenshot, Science Edition, inside the chemical laboratory, laboratory equipment, small drawer on the left side, in the style of white and light grey, neo-traditionalist, kerem beyit, Xbox 360 graphics, white and light grey --ar 8:5"
 
@@ -30,7 +28,7 @@ _**N.B:**_ The process wasn't as straightforward as it might appear. There were 
 
 > **More Hallucinations!**
 
-* **Characters (Midjourney):**
+## Characters (Midjourney)
 
 For Liposome Character I found it difficult to create the right character that would nicely fit the game. Initially, I experimented with the following prompt for this purpose: “Liposome turn to the right, Angry birds style but Science edition, neo-traditionalist, kerem beyit, Xbox 360 graphics, simple sprite, 2d, white background”. But I ended up with characters that looked like they came straight out of a fairy tale.
 
@@ -52,7 +50,7 @@ _**Virus prompt:**_ "Red virus monster, silly, amusing, Angry birds style but Sc
 
 > **Ah, silly little virus!**
 
-* **Objects (Midjourney):**
+## Objects (Midjourney)
 
 I created several images of laboratory equipment and flasks, then cropped them and cleared the background using Adobe Express. 
 
@@ -64,7 +62,7 @@ _**Laboratory flasks prompt:**_ “Laboratory flasks. Large Laboratory flasks. n
 
 ![go_sachs_Laboratory_flasks _Large_Laboratory_flasks _neo-tradit_959764f3-e84e-4fa0-8be7-30e62dc607c5](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/e84c6680-01e8-47bf-a168-77dd540d3f27)
 
-* **Winning/Losing Screen:**
+## Winning/Losing Screen (DALL·E 3 from GPT-4)
 
 I used these prompts to create the winning and losing screens. Once the image was ready, I threw in 'made by Ivan Bernar' tag using PowerPoint. After grouping everything together, I saved it all as one picture.
 
