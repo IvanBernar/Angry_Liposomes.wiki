@@ -1,8 +1,8 @@
 In this part, you can find all the creative prompts that brought the game visuals to life.
 
-## Title Screen (DALL·E 3 from GPT-4)
+## Title Screen
 
-_**Title screen prompt:**_ “Photo of a horizontal vibrant home screen for a video game titled 'Angry Liposomes'. The design is inspired by the 'Angry Birds' game aesthetic but different. Laboratory elements like Eppendorf Tubes, peptide shakers, and laboratory flasks dominate the background. No syringes. The game logo is prominently displayed at the center-top, with stylized liposome characters looking angry and ready for action on either side. A 'Play' button is located at the bottom center, surrounded by greenish mist. Use a green monochromatic color scheme. Add "made by Ivan Bernar" in the bottom right corner. “
+_**Title screen prompt (DALL·E 3 from GPT-4):**_ “Photo of a horizontal vibrant home screen for a video game titled 'Angry Liposomes'. The design is inspired by the 'Angry Birds' game aesthetic but different. Laboratory elements like Eppendorf Tubes, peptide shakers, and laboratory flasks dominate the background. No syringes. The game logo is prominently displayed at the center-top, with stylized liposome characters looking angry and ready for action on either side. A 'Play' button is located at the bottom center, surrounded by greenish mist. Use a green monochromatic color scheme. Add "made by Ivan Bernar" in the bottom right corner. “
 
 ![angry_liposomes](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/d330aec0-222a-490f-af8f-1e18d563eb58)
 
@@ -14,9 +14,9 @@ _**N.B:**_ In my initial experimentation with prompts, I noticed that ChatGPT di
 
 > **Syringes Madness!!!**
 
-## Backgrounds (Midjourney)
+## Backgrounds 
 
-_**Background prompt:**_ "Angry birds skyline in iPhone screenshot, Science Edition, inside the chemical laboratory, laboratory equipment, small drawer on the left side, in the style of white and light grey, neo-traditionalist, kerem beyit, Xbox 360 graphics, white and light grey --ar 8:5"
+_**Background prompt (Midjourney):**_ "Angry birds skyline in iPhone screenshot, Science Edition, inside the chemical laboratory, laboratory equipment, small drawer on the left side, in the style of white and light grey, neo-traditionalist, kerem beyit, Xbox 360 graphics, white and light grey --ar 8:5"
 
 After creating the image, I added the text below using PowerPoint. I then grouped the elements together and saved the entire lelements as a single picture.
 
@@ -28,9 +28,9 @@ _**N.B:**_ The process wasn't as straightforward as it might appear. There were 
 
 > **More Hallucinations!**
 
-## Characters (Midjourney)
+## Characters 
 
-For Liposome Character I found it difficult to create the right character that would nicely fit the game. Initially, I experimented with the following prompt for this purpose: “Liposome turn to the right, Angry birds style but Science edition, neo-traditionalist, kerem beyit, Xbox 360 graphics, simple sprite, 2d, white background”. But I ended up with characters that looked like they came straight out of a fairy tale.
+For Liposome Character I found it difficult to create the right character that would nicely fit the game. Initially, I experimented with the following prompt for this purpose (Midjourney): “Liposome turn to the right, Angry birds style but Science edition, neo-traditionalist, kerem beyit, Xbox 360 graphics, simple sprite, 2d, white background”. But I ended up with characters that looked like they came straight out of a fairy tale.
 
 ![go_sachs_Liposome_turn_to_the_right_Angry_birds_style_but_Scien_8658d289-c091-41a3-a9d1-657808f05d4e](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/cc80a13c-9e88-42ce-86c7-2d5676f26cc6)
 
@@ -44,33 +44,33 @@ So, I figured I'd save time and just use one of the characters from the title sc
 
 Creating prompts for the virus was way easier, and I ended up with a bunch of cool pictures. I used the following prompt for that.
 
-_**Virus prompt:**_ "Red virus monster, silly, amusing, Angry birds style but Science edition, simple sprite, 2d, white background"
+_**Virus prompt (Midjourney):**_ "Red virus monster, silly, amusing, Angry birds style but Science edition, simple sprite, 2d, white background"
 
 ![go_sachs_Red_Corona_virus_monster_silly_amusing_Angry_birds_sty_117a9299-f49c-46e5-83e0-064928a55171](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/481e9cbc-1efd-4987-b930-79bdfff9732e)
 
 > **Ah, silly little virus!**
 
-## Objects (Midjourney)
+## Objects 
 
 I created several images of laboratory equipment and flasks, then cropped them and cleared the background using Adobe Express. 
 
-_**Laboratory equipment prompt:**_ “Laboratory equipment. Large Laboratory equipment. Item assets sprites. White background. In-game sprites.”
+_**Laboratory equipment prompt (Midjourney):**_ “Laboratory equipment. Large Laboratory equipment. Item assets sprites. White background. In-game sprites.”
 
 ![go_sachs_Laboratory_equipment _Large_Laboratory_equipment _Item_9bc2b837-0208-46f0-8928-835f2a7d8f9e](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/1ce7b1e8-3ed1-4837-ae1d-c9a3238be666)
 
-_**Laboratory flasks prompt:**_ “Laboratory flasks. Large Laboratory flasks. neo-traditionalist, kerem beyit, Xbox 360 graphics, white and light grey. Item assets sprites. White background. In-game sprites”
+_**Laboratory flasks prompt (Midjourney):**_ “Laboratory flasks. Large Laboratory flasks. neo-traditionalist, kerem beyit, Xbox 360 graphics, white and light grey. Item assets sprites. White background. In-game sprites”
 
 ![go_sachs_Laboratory_flasks _Large_Laboratory_flasks _neo-tradit_959764f3-e84e-4fa0-8be7-30e62dc607c5](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/e84c6680-01e8-47bf-a168-77dd540d3f27)
 
-## Winning/Losing Screen (DALL·E 3 from GPT-4)
+## Winning/Losing Screen
 
 I used these prompts to create the winning and losing screens. Once the image was ready, I threw in 'made by Ivan Bernar' tag using PowerPoint. After grouping everything together, I saved it all as one picture.
 
-_**Winning Screen prompt:**_ "Photo of the horizontal vibrant home screen with logo for a video game titled "Congratulations! You're the ultimate viral victor!". The design is inspired by the 'Angry Birds' game aesthetic but different. Laboratory elements like Eppendorf Tubes, peptide shakers, and laboratory flasks dominate the background. The game logo is prominently displayed at the center top, with stylized green liposome characters looking happy and ready for action.  Use a green monochromatic color scheme".
+_**Winning Screen prompt (DALL·E 3 from GPT-4):**_ "Photo of the horizontal vibrant home screen with logo for a video game titled "Congratulations! You're the ultimate viral victor!". The design is inspired by the 'Angry Birds' game aesthetic but different. Laboratory elements like Eppendorf Tubes, peptide shakers, and laboratory flasks dominate the background. The game logo is prominently displayed at the center top, with stylized green liposome characters looking happy and ready for action.  Use a green monochromatic color scheme".
 
 ![winning_image](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/4fec8c83-bd20-41b2-b7a6-31638d9a51fd)
 
-_**Losing Screen prompt:**_ "Photo of a horizontal vibrant home screen for a video game titled 'The virus has gone viral!'. The design is inspired by the 'Angry Birds' game aesthetic but different. Laboratory elements like Eppendorf Tubes, peptide shakers, and laboratory flasks dominate the background. The game logo is prominently displayed at the center-top, with stylized red virus characters looking angry and ready for action on either side. Text 'Try Again' is located at the bottom center, surrounded by greenish mist. Use a green monochromatic color scheme."
+_**Losing Screen prompt (DALL·E 3 from GPT-4):**_ "Photo of a horizontal vibrant home screen for a video game titled 'The virus has gone viral!'. The design is inspired by the 'Angry Birds' game aesthetic but different. Laboratory elements like Eppendorf Tubes, peptide shakers, and laboratory flasks dominate the background. The game logo is prominently displayed at the center-top, with stylized red virus characters looking angry and ready for action on either side. Text 'Try Again' is located at the bottom center, surrounded by greenish mist. Use a green monochromatic color scheme."
 
 ![losing_image](https://github.com/IvanBernar/Angry_Liposomes/assets/145397167/48a3bddc-fd59-4a41-b190-1520977a0754)
 
